@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>Student Dashboard - SMS</title>
+		<!-- Bootstrap CSS -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+			rel="stylesheet" />
+		<!-- Custom CSS -->
+		<link
+			rel="stylesheet"
+			href="css/styles.css" />
+		<!-- Font Awesome -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+		<style>
+			#wrapper {
+				display: flex;
+			}
+			#content-wrapper {
+				width: 100%;
+				overflow-x: hidden;
+			}
+			.sidebar {
+				min-height: 100vh;
+				width: 224px;
+				transition: all 0.3s;
+			}
+			@media (max-width: 768px) {
+				.sidebar {
+					display: none;
+				}
+			}
+		</style>
+	</head>
+	<body id="page-top">
+		<div id="wrapper">
+			<!-- Sidebar -->
+			<ul
+				class="navbar-nav bg-gradient-primary sidebar sidebar-light accordion"
+				id="accordionSidebar">
+				<a
+					class="sidebar-brand d-flex align-items-center justify-content-center my-3 text-decoration-none"
+					href="student-dashboard.html">
+					<div class="sidebar-brand-icon rotate-n-15">
+						<i class="fas fa-user-graduate fa-2x text-white"></i>
+					</div>
+					<div class="sidebar-brand-text mx-3 text-white">
+						Student Portal
+					</div>
+				</a>
+				<hr class="sidebar-divider my-0 border-white opacity-25" />
+				<li class="nav-item active">
+					<a
+						class="nav-link"
+						href="student-dashboard.html">
+						<i class="fas fa-fw fa-tachometer-alt"></i>
+						<span>Dashboard</span></a
+					>
+				</li>
+				<hr class="sidebar-divider border-white opacity-25" />
+				<div
+					class="sidebar-heading text-white-50 px-3 small text-uppercase">
+					Academics
+				</div>
+				<li class="nav-item">
+					<a
+						class="nav-link collapsed"
+						href="student-courses.html">
+						<i class="fas fa-fw fa-book"></i>
+						<span>My Courses</span>
+					</a>
+				</li>
+				<li class="nav-item">
+					<a
+						class="nav-link collapsed"
+						href="student-attendance.html">
+						<i class="fas fa-fw fa-calendar-check"></i>
+						<span>My Attendance</span>
+					</a>
+				</li>
+			</ul>
+
+			<div
+				id="content-wrapper"
+				class="d-flex flex-column">
+				<div id="content">
+					<nav
+						class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow px-4">
+						<button
+							id="sidebarToggleTop"
+							class="btn btn-link d-md-none rounded-circle mr-3">
+							<i class="fa fa-bars"></i>
+						</button>
+						<ul class="navbar-nav ms-auto">
+							<li class="nav-item dropdown no-arrow">
+								<a
+									class="nav-link dropdown-toggle"
+									href="#"
+									id="userDropdown"
+									role="button"
+									data-bs-toggle="dropdown"
+									aria-haspopup="true"
+									aria-expanded="false">
+									<span
+										class="mr-2 d-none d-lg-inline text-gray-600 small"
+										>Student Name</span
+									>
+									<img
+										class="img-profile rounded-circle ms-2"
+										src="https://source.unsplash.com/QAB-WJcbgJk/60x60"
+										style="height: 32px; width: 32px" />
+								</a>
+								<div
+									class="dropdown-menu dropdown-menu-end shadow animated--grow-in"
+									aria-labelledby="userDropdown">
+									<a
+										class="dropdown-item"
+										href="index.html">
+										<i
+											class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+										Logout
+									</a>
+								</div>
+							</li>
+						</ul>
+					</nav>
+
+					<div class="container-fluid">
+						<div
+							class="d-sm-flex align-items-center justify-content-between mb-4">
+							<h1 class="h3 mb-0 text-gray-800">Dashboard</h1>
+						</div>
+
+						<div class="row">
+							<!-- Enrolled Courses Card -->
+							<div class="col-xl-3 col-md-6 mb-4">
+								<div class="card border-left-primary shadow h-100 py-2">
+									<div class="card-body">
+										<div class="row no-gutters align-items-center">
+											<div class="col mr-2">
+												<div
+													class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+													Enrolled Courses
+												</div>
+												<div
+													class="h5 mb-0 font-weight-bold text-gray-800">
+													4
+												</div>
+											</div>
+											<div class="col-auto">
+												<i
+													class="fas fa-book fa-2x text-gray-300"></i>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<!-- Attendance Card -->
+							<div class="col-xl-3 col-md-6 mb-4">
+								<div class="card border-left-success shadow h-100 py-2">
+									<div class="card-body">
+										<div class="row no-gutters align-items-center">
+											<div class="col mr-2">
+												<div
+													class="text-xs font-weight-bold text-success text-uppercase mb-1">
+													Avg. Attendance
+												</div>
+												<div
+													class="h5 mb-0 font-weight-bold text-gray-800">
+													85%
+												</div>
+											</div>
+											<div class="col-auto">
+												<i
+													class="fas fa-clipboard-list fa-2x text-gray-300"></i>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<footer class="sticky-footer bg-white py-4">
+					<div class="container my-auto">
+						<div class="copyright text-center my-auto">
+							<span>Copyright &copy; SMS 2026</span>
+						</div>
+					</div>
+				</footer>
+			</div>
+		</div>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>

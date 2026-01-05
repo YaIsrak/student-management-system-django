@@ -1,0 +1,111 @@
+{% extends 'admin/layout.html' %}
+<!--  -->
+{% block title %}Add Student{% endblock %} {% block content %}
+<div class="container-fluid">
+	<div class="d-sm-flex align-items-center justify-content-between mb-4">
+		<h1 class="h3 mb-0 text-gray-800">Add New Student</h1>
+		<a
+			href="{% url 'admin_students'%}"
+			class="d-none d-sm-inline-block btn btn-sm btn-secondary shadow-sm">
+			<i class="fas fa-arrow-left fa-sm text-white-50"></i>
+			Back to List
+		</a>
+	</div>
+
+	<div class="card shadow mb-4">
+		<div class="card-header py-3">
+			<h6 class="m-0 font-weight-bold text-primary">Student Information</h6>
+		</div>
+		<div class="card-body">
+			<form>
+				<div class="row">
+					<div class="col-md-6 mb-3">
+						<label
+							for="firstName"
+							class="form-label"
+							>First Name</label
+						>
+						<input
+							type="text"
+							class="form-control"
+							id="firstName"
+							placeholder="John"
+							required />
+					</div>
+					<div class="col-md-6 mb-3">
+						<label
+							for="lastName"
+							class="form-label"
+							>Last Name</label
+						>
+						<input
+							type="text"
+							class="form-control"
+							id="lastName"
+							placeholder="Doe"
+							required />
+					</div>
+				</div>
+				<div class="mb-3">
+					<label
+						for="email"
+						class="form-label"
+						>Email Address</label
+					>
+					<input
+						type="email"
+						class="form-control"
+						id="email"
+						placeholder="john.doe@example.com"
+						required />
+				</div>
+				<div class="row">
+					<div class="col-md-6 mb-3">
+						<label
+							for="course"
+							class="form-label"
+							>Course</label
+						>
+						<select
+							class="form-select"
+							id="course">
+							<option selected>Select Course...</option>
+							<option>Computer Science</option>
+							<option>Mathematics</option>
+							<option>Physics</option>
+						</select>
+					</div>
+					<div class="col-md-6 mb-3">
+						<label
+							for="phone"
+							class="form-label"
+							>Phone Number</label
+						>
+						<input
+							type="tel"
+							class="form-control"
+							id="phone"
+							placeholder="+1 234 567 890" />
+					</div>
+				</div>
+				<div class="mb-3">
+					<label
+						for="address"
+						class="form-label"
+						>Address</label
+					>
+					<textarea
+						class="form-control"
+						id="address"
+						rows="3"></textarea>
+				</div>
+				<button
+					type="submit"
+					class="btn btn-primary">
+					Add Student
+				</button>
+			</form>
+		</div>
+	</div>
+</div>
+{% endblock %}
